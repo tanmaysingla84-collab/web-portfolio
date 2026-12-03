@@ -1,0 +1,7 @@
+# robots.txt for Tanmay Singla Portfolio
+User-agent: *
+Allow: /
+
+Disallow: /scratch/
+
+Sitemap: https://tanmaysingla.com/sitemap.xml

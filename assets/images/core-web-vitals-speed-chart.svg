@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="Core Web Vitals targets chart showing LCP under 2.5 seconds, INP under 200ms, and CLS under 0.1">
+  <rect width="720" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="360" y="38" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="20" font-weight="bold">Core Web Vitals Engineering Benchmarks (Tanmay Singla)</text>
+
+  <rect x="45" y="75" width="195" height="185" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="142" y="110" text-anchor="middle" fill="#0f766e" font-family="sans-serif" font-size="15" font-weight="bold">LCP (Loading)</text>
+  <text x="142" y="155" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="26" font-weight="bold">0.8 s</text>
+  <text x="142" y="190" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="12">Google Target: &lt; 2.5 s</text>
+  <text x="142" y="220" text-anchor="middle" fill="#334155" font-family="sans-serif" font-size="12">Zero render-blocking CSS</text>
+
+  <rect x="262" y="75" width="195" height="185" rx="10" fill="#ffffff" stroke="#4338ca" stroke-width="2"/>
+  <text x="360" y="110" text-anchor="middle" fill="#4338ca" font-family="sans-serif" font-size="15" font-weight="bold">INP (Interactivity)</text>
+  <text x="360" y="155" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="26" font-weight="bold">35 ms</text>
+  <text x="360" y="190" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="12">Google Target: &lt; 200 ms</text>
+  <text x="360" y="220" text-anchor="middle" fill="#334155" font-family="sans-serif" font-size="12">Deferred lightweight JS</text>
+
+  <rect x="480" y="75" width="195" height="185" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="577" y="110" text-anchor="middle" fill="#0f766e" font-family="sans-serif" font-size="15" font-weight="bold">CLS (Visual Stability)</text>
+  <text x="577" y="155" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="26" font-weight="bold">0.00</text>
+  <text x="577" y="190" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="12">Google Target: &lt; 0.10</text>
+  <text x="577" y="220" text-anchor="middle" fill="#334155" font-family="sans-serif" font-size="12">Explicit image dimensions</text>
+</svg>

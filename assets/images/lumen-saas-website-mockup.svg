@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="Lumen SaaS website redesign case study showing organic traffic lift and Core Web Vitals improvements">
+  <rect width="720" height="340" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="360" y="38" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="20" font-weight="bold">Lumen SaaS Website Redesign: Before vs. After Optimization</text>
+
+  <rect x="45" y="70" width="295" height="230" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="192" y="102" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="15" font-weight="bold">Legacy Bloated Site</text>
+  <text x="192" y="142" text-anchor="middle" fill="#334155" font-family="sans-serif" font-size="14">LCP Load Time: 4.3 sec</text>
+  <text x="192" y="172" text-anchor="middle" fill="#334155" font-family="sans-serif" font-size="14">Organic Signups: 120 / mo</text>
+  <text x="192" y="202" text-anchor="middle" fill="#334155" font-family="sans-serif" font-size="14">Internal Links: Orphaned Docs</text>
+  <text x="192" y="245" text-anchor="middle" fill="#b91c1c" font-family="sans-serif" font-size="14" font-weight="bold">Lighthouse Score: 58 / 100</text>
+
+  <rect x="380" y="70" width="295" height="230" rx="10" fill="#eef2ff" stroke="#4338ca" stroke-width="2"/>
+  <text x="527" y="102" text-anchor="middle" fill="#4338ca" font-family="sans-serif" font-size="15" font-weight="bold">Tanmay Singla Rebuild</text>
+  <text x="527" y="142" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">LCP Load Time: 0.8 sec</text>
+  <text x="527" y="172" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">Organic Signups: 342 / mo (+185%)</text>
+  <text x="527" y="202" text-anchor="middle" fill="#0f172a" font-family="sans-serif" font-size="14">Hub-and-Spoke Feature Clusters</text>
+  <text x="527" y="245" text-anchor="middle" fill="#0f766e" font-family="sans-serif" font-size="14" font-weight="bold">Lighthouse Score: 100 / 100</text>
+</svg>

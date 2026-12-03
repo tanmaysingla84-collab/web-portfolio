@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="Tanmay Singla architectural web atelier showcase with Lighthouse 100 metrics">
+  <rect width="640" height="420" fill="#0a0a0c"/>
+  <rect x="24" y="24" width="592" height="372" fill="#121216" stroke="#f0ede6" stroke-opacity="0.25"/>
+  <line x1="24" y1="74" x2="616" y2="74" stroke="#f0ede6" stroke-opacity="0.2"/>
+  <text x="48" y="54" fill="#f0ede6" font-family="monospace" font-size="11" letter-spacing="2">TANMAY SINGLA // ARCHITECTURAL BUILD</text>
+  <rect x="572" y="44" width="10" height="10" fill="#ff3d00"/>
+
+  <text x="48" y="135" fill="#f0ede6" font-family="Georgia, serif" font-size="34">Websites built with</text>
+  <text x="48" y="176" fill="#ff3d00" font-family="Georgia, serif" font-style="italic" font-size="34">precision &amp; velocity.</text>
+
+  <line x1="48" y1="220" x2="592" y2="220" stroke="#f0ede6" stroke-opacity="0.2"/>
+  <text x="48" y="255" fill="#9b978e" font-family="monospace" font-size="11">LIGHTHOUSE SEO</text>
+  <text x="48" y="292" fill="#f0ede6" font-family="Georgia, serif" font-size="32">100 / 100</text>
+
+  <text x="250" y="255" fill="#9b978e" font-family="monospace" font-size="11">MOBILE LCP</text>
+  <text x="250" y="292" fill="#f0ede6" font-family="Georgia, serif" font-size="32">0.8 sec</text>
+
+  <text x="440" y="255" fill="#9b978e" font-family="monospace" font-size="11">ORGANIC LIFT</text>
+  <text x="440" y="292" fill="#ff3d00" font-family="Georgia, serif" font-size="32">+185%</text>
+
+  <polyline points="48,364 150,356 260,342 370,322 480,305 590,278" fill="none" stroke="#f0ede6" stroke-width="2.5"/>
+  <circle cx="590" cy="278" r="5" fill="#ff3d00"/>
+</svg>

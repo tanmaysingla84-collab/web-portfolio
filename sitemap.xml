@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tanmaysingla.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://tanmaysingla.com/assets/images/custom-website-builder-hero.svg</image:loc>
+      <image:title>Tanmay Singla Custom Website Builder Portfolio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/portfolio/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/portfolio/lumen-saas-redesign.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://tanmaysingla.com/assets/images/lumen-saas-website-mockup.svg</image:loc>
+      <image:title>Lumen SaaS Website Redesign Case Study</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/portfolio/aura-commerce-store.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://tanmaysingla.com/assets/images/aura-ecommerce-store-mockup.svg</image:loc>
+      <image:title>Aura Commerce Store Architecture Case Study</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/services/custom-web-design.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://tanmaysingla.com/assets/images/website-architecture-sitemap-diagram.svg</image:loc>
+      <image:title>Hub and Spoke Website Internal Linking Diagram</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/services/ecommerce-website-development.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/services/technical-seo-performance.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://tanmaysingla.com/assets/images/core-web-vitals-speed-chart.svg</image:loc>
+      <image:title>Core Web Vitals Engineering Benchmarks</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/guides/website-launch-seo-checklist.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/about.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tanmaysingla.com/contact.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
