@@ -167,27 +167,27 @@
     const previews = {
       lumen: {
         img: "assets/images/lumen-saas-website-mockup.svg",
-        alt: "Lumen SaaS website redesign metrics comparison",
-        title: "01 // Lumen Analytics",
+        alt: "SaaS website redesign case study performance comparison",
+        title: "01 // Lumen Analytics (SaaS Redesign)",
         desc: "Replaced a 4.3s page-builder site with semantic HTML5 and structured product clusters—lifting organic signups by 185%.",
-        href: "portfolio/lumen-saas-redesign.html",
-        cta: "Open Case Study"
+        href: "portfolio/saas-website-redesign-case-study.html",
+        cta: "Open SaaS Case Study"
       },
       aura: {
         img: "assets/images/aura-ecommerce-store-mockup.svg",
-        alt: "Aura Botanical custom ecommerce storefront architecture",
-        title: "02 // Aura Botanical",
+        alt: "Custom ecommerce website case study storefront architecture",
+        title: "02 // Aura Botanical (Custom Ecommerce)",
         desc: "Headless D2C storefront with canonical collection hubs and Product JSON-LD, achieving 3.9% store conversion.",
-        href: "portfolio/aura-commerce-store.html",
-        cta: "Open Case Study"
+        href: "portfolio/custom-ecommerce-website-case-study.html",
+        cta: "Open Ecommerce Case Study"
       },
       checklist: {
         img: "assets/images/core-web-vitals-speed-chart.svg",
-        alt: "Core Web Vitals speed benchmarks chart",
-        title: "03 // Launch Protocol",
+        alt: "Core Web Vitals optimization and website launch SEO checklist benchmarks",
+        title: "03 // Website Launch SEO Checklist",
         desc: "The 15-step pre-launch technical audit guarding 301 redirects, canonicals, sitemaps, and 0.00 CLS across deployments.",
         href: "guides/website-launch-seo-checklist.html",
-        cta: "Read Protocol"
+        cta: "Read Launch Checklist"
       }
     };
 
@@ -225,43 +225,43 @@
     const nodeInfo = {
       hub: {
         title: "Homepage Pillar Hub (/)",
-        keyword: "custom website builder",
+        keyword: "custom website builder (Primary)",
         schema: "ProfessionalService + WebSite + FAQPage",
         desc: "Distributes internal link equity across service verticals, case studies, and launch playbooks.",
-        href: "portfolio/index.html",
-        cta: "Open Portfolio Index"
+        href: "portfolio/website-builder-portfolio.html",
+        cta: "Open Website Builder Portfolio"
       },
       lumen: {
-        title: "Lumen SaaS Case Study",
+        title: "SaaS Website Redesign Case Study",
         keyword: "SaaS website redesign case study",
         schema: "CreativeWork + BreadcrumbList",
         desc: "Cut mobile LCP from 4.3s to 0.8s and lifted organic demo signups by +185%.",
-        href: "portfolio/lumen-saas-redesign.html",
-        cta: "Read Case Study"
+        href: "portfolio/saas-website-redesign-case-study.html",
+        cta: "Read SaaS Case Study"
       },
       aura: {
-        title: "Aura Commerce Case Study",
+        title: "Custom Ecommerce Website Case Study",
         keyword: "custom ecommerce website case study",
         schema: "CreativeWork + Product + Offer",
         desc: "Canonicalized collection filters and implemented rich product snippets to reach 3.9% CVR.",
-        href: "portfolio/aura-commerce-store.html",
-        cta: "Read Case Study"
+        href: "portfolio/custom-ecommerce-website-case-study.html",
+        cta: "Read Ecommerce Case Study"
       },
       services: {
-        title: "Custom Web & Ecommerce Services",
+        title: "Custom Web Design Services",
         keyword: "custom web design services",
-        schema: "Service + BreadcrumbList",
+        schema: "Service + FAQPage + BreadcrumbList",
         desc: "Commercial service landing pages engineered around buyer intent and Core Web Vitals.",
-        href: "services/custom-web-design.html",
-        cta: "Explore Services"
+        href: "services/custom-web-design-services.html",
+        cta: "Explore Web Design Services"
       },
       seo: {
-        title: "Website Launch SEO Protocol",
-        keyword: "website launch SEO checklist",
-        schema: "HowTo + Service",
-        desc: "15-step launch QA workflow preserving rankings with 301s, sitemaps, and 0.00 CLS.",
-        href: "guides/website-launch-seo-checklist.html",
-        cta: "Read Launch Checklist"
+        title: "Technical SEO Optimization",
+        keyword: "technical seo optimization",
+        schema: "Service + FAQPage + BreadcrumbList",
+        desc: "Core Web Vitals tuning, structured data, XML sitemaps, and zero-orphan internal linking.",
+        href: "services/technical-seo-optimization.html",
+        cta: "Explore Technical SEO"
       }
     };
 
@@ -342,7 +342,7 @@
       const nameInput = document.getElementById("contact-name");
       const visitorName = nameInput && nameInput.value.trim() ? nameInput.value.trim() : "there";
       contactStatus.textContent =
-        "Thanks, " + visitorName + ". Your brief is logged—expect a direct reply from Tanmay within 1 business day.";
+        "Thanks, " + visitorName + ". Your project brief is logged—expect a direct reply within 1 business day.";
       contactStatus.style.display = "block";
       contactForm.reset();
     });

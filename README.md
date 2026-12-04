@@ -1,16 +1,18 @@
 # Tanmay Singla — Custom Website Builder Portfolio
 
-A clean, multi-page **website builder portfolio** for **Tanmay Singla**, built with semantic HTML5, zero-bloat CSS, deferred vanilla JavaScript, and full technical SEO.
+A clean, multi-page **custom website builder** portfolio engineered with semantic HTML5, zero-bloat CSS, deferred vanilla JavaScript, and strict keyword-to-URL SEO mapping.
 
-## Site Architecture
+## Keyword-to-URL Architecture
 
-- `index.html` — Homepage pillar with featured case studies, service clusters, interactive project scope estimator, and `ProfessionalService` / `WebSite` / `FAQPage` JSON-LD.
-- `portfolio/index.html` — Portfolio hub (`CollectionPage` + `ItemList` schema).
-- `portfolio/lumen-saas-redesign.html` — B2B SaaS redesign case study (`CreativeWork` schema + table of contents).
-- `portfolio/aura-commerce-store.html` — D2C ecommerce storefront case study.
-- `services/custom-web-design.html` — Custom web design service page (`Service` schema).
-- `services/ecommerce-website-development.html` — Ecommerce development service page.
-- `services/technical-seo-performance.html` — Core Web Vitals & technical SEO page.
-- `guides/website-launch-seo-checklist.html` — 15-step launch playbook (`HowTo` schema).
-- `about.html` & `contact.html` — Profile of Tanmay Singla (`AboutPage`) and interactive discovery inquiry form (`ContactPage`).
+- `index.html` — Primary Keyword: `custom website builder`
+- `portfolio/website-builder-portfolio.html` — Keyword: `website builder portfolio`
+- `portfolio/saas-website-redesign-case-study.html` — Keyword: `SaaS website redesign case study`
+- `portfolio/custom-ecommerce-website-case-study.html` — Keyword: `custom ecommerce website case study`
+- `services/custom-web-design-services.html` — Keyword: `custom web design services`
+- `services/ecommerce-website-development.html` — Keyword: `ecommerce website development`
+- `services/technical-seo-optimization.html` — Keyword: `technical seo optimization`
+- `services/core-web-vitals-optimization.html` — Keyword: `core web vitals optimization`
+- `guides/website-launch-seo-checklist.html` — Keyword: `website launch SEO checklist`
+- `freelance-web-developer.html` — Keyword: `freelance web developer`
+- `request-website-quote.html` — Keyword: `request website quote`
 - `robots.txt` & `sitemap.xml` — Crawler directives and image-annotated XML sitemap.
